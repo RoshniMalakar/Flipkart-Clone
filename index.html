@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flipkart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top">
+      <div class="logs">
+        <img
+          src="data:image/jpeg;base64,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"
+          alt=""
+        />
+        <div class="travel">
+          <i class="fa fa-plane" aria-hidden="true"></i>
+          <a href="#">Travel</a>
+        </div>
+      </div>
+      <p class="location">
+        <i class="fa fa-map-marker" aria-hidden="true"></i> Location not set
+        <a href="#">Select delivery location > </a>
+      </p>
+    </div>
+    <div class="second">
+      <div class="search">
+        <i class="fa fa-search" aria-hidden="true"></i>
+        <input type="text" placeholder="Search for Product, Brands and more" />
+      </div>
+      <div class="btn">
+        <div class="login">
+          <i class="fa fa-user-circle" aria-hidden="true"></i>
+          <p>
+            Login <i class="fa fa-angle-down" aria-hidden="true" id="arrow"></i>
+          </p>
+          <div class="log">
+            <p>
+              New customer?<a href="#">&nbsp;<b>Sign Up</b></a>
+            </p>
+            <ul class="ul">
+              <li>
+                <a href="#"
+                  ><i class="fa fa-user-circle" aria-hidden="true"></i
+                  >&nbsp;&nbsp; My Profile</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-star" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Flipkart Plus Zone</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-archive" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Orders</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-heart" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Wishlist</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                  &nbsp;&nbsp; Become a Seller</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-gift" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Rewards</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-gift" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Gift Cards</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-bell" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Notification Preference</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-headphones" aria-hidden="true"></i>
+                  &nbsp;&nbsp; 24 X 7 Customer Care</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-television" aria-hidden="true"></i
+                  >&nbsp;&nbsp; Advertise</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fa fa-download" aria-hidden="true"></i>&nbsp;&nbsp;
+                  Download App</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="more">
+          <ul class="list">
+            <li>
+              <a href="#"
+                >More<i
+                  class="fa fa-angle-down"
+                  aria-hidden="true"
+                  id="arrow"
+                ></i>
+              </a>
+              <ul class="sub_list">
+                <li>More</li>
+                <li>
+                  <i class="fa fa-gift" aria-hidden="true"></i
+                  ><a href="#">Become a Seller</a>
+                </li>
+                <li>
+                  <i class="fa fa-bell" aria-hidden="true"></i
+                  ><a href="#">Notification Settings</a>
+                </li>
+                <li>
+                  <i class="fa fa-headphones" aria-hidden="true"></i
+                  ><a href="#">24X7 Customer Care</a>
+                </li>
+                <li>
+                  <i class="fa fa-television" aria-hidden="true"></i>
+                  <a href="#">Advertise on Flipkart</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="cart">
+          <i class="fa fa-cart-plus" aria-hidden="true"></i>
+          <p>Cart</p>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <div class="list0">
+      <ul>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">For you</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Fashion</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Mobiles</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Beauty</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Electronics</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Home</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Appliances</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Toys & Babies</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Food & Health</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Auto ACC</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Sports & Fitness</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Books & Stationary</a>
+        </li>
+        <li>
+          <i class="fa fa-shopping-bag" aria-hidden="true"></i
+          ><a href="#">Furniture</a>
+        </li>
+      </ul>
+    </div>
+    <div class="img_sld">
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim2.flixcart.com/fk-p-flap/1620/790/image/5b553aa635a9a18a.jpg?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim2.flixcart.com/fk-p-flap/1620/790/image/42197a8480060f89.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim2.flixcart.com/fk-p-flap/1620/790/image/d7b932b684e85188.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/0d961ed1b80cd9c3.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/4f27f3334e9741c6.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/1620/790/image/f5c408ed90f60971.png?q=80"
+        alt=""
+      />
+    </div>
+    <div class="item_con">
+      <div class="images">
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/5dca7713b355df43.jpg?q=80"
+            alt=""
+          />
+          <p>Fashion</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/d7eae409dc461a54.jpg?q=80"
+            alt=""
+          />
+          <p>Travel</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/a080ac3397f3612d.png?q=80"
+            alt=""
+          />
+          <p>Electronics</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/506347d817d14025.jpg?q=80"
+            alt=""
+          />
+          <p>Home & Kitchen</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Auto ACC</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/d4d87d1307cd2a29.jpg?q=80"
+            alt=""
+          />
+          <p>Toys</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e1b4ec56637b0ac0.jpg?q=80"
+            alt=""
+          />
+          <p>GenZ Trends</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/c7f57c3d9a547417.jpg?q=80"
+            alt=""
+          />
+          <p>Next Gen</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/a6189afdd765a687.jpg?q=80"
+            alt=""
+          />
+          <p>Mobiles</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/f9ebd80a4825f28e.jpg?q=80"
+            alt=""
+          />
+          <p>Food & Health</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/51b0d5f9aabc2462.jpg?q=80"
+            alt=""
+          />
+          <p>Appliances</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/d31d524f681630af.jpg?q=80"
+            alt=""
+          />
+          <p>Beauty</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/9be859f78d39cc22.jpg?q=80"
+            alt=""
+          />
+          <p>Furniture</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/c632b839ac6d183e.jpg?q=80"
+            alt=""
+          />
+          <p>Sports</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/38e2f5617d0edd27.png?q=80"
+            alt=""
+          />
+          <p>Flipkart Pay</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e476bbcf4677c695.jpg?q=80"
+            alt=""
+          />
+          <p>SuperCoin</p>
+        </div>
+      </div>
+    </div>
+    <div class="three">
+      <h2>Sponsored</h2>
+      <div class="img">
+        <img
+          src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/fb1fe7274e124fe7.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/77bdbffe3c94c3d7.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/00b54f685ac66fd2.png?q=80"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="three2">
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/6c9f346050c57f56.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/a749d28c0824545e.png?q=80"
+        alt=""
+      />
+      <img
+        src="https://rukminim1.flixcart.com/fk-p-flap/380/510/image/7ec923632843f23c.png?q=80"
+        alt=""
+      />
+    </div>
+    <div class="trends">
+      <h2>Trends you may like</h2>
+      <div class="img">
+        <div class="img1">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/5dca7713b355df43.jpg?q=80"
+            alt=""
+          />
+          <p>Fusion Lehenga</p>
+        </div>
+        <div class="img2">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/5dca7713b355df43.jpg?q=80"
+            alt=""
+          />
+          <p>Fusion Lehenga</p>
+        </div>
+        <div class="img3">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/5dca7713b355df43.jpg?q=80"
+            alt=""
+          />
+          <p>Fusion Lehenga</p>
+        </div>
+        <div class="img4">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/5dca7713b355df43.jpg?q=80"
+            alt=""
+          />
+          <p>Fusion Lehenga</p>
+        </div>
+      </div>
+    </div>
+    <div class="trends2">
+      <h2>Best Gadgets & appliances</h2>
+      <div class="img">
+        <div class="img1">
+          <img
+            src="https://rukminim2.flixcart.com/image/612/612/xif0q/headphone/u/n/8/-original-imahgnf4rwhaefft.jpeg?q=70"
+            alt=""
+          />
+          <p>True wireless <br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img2">
+          <img
+            src="https://rukminim2.flixcart.com/image/612/612/xif0q/trimmer/s/d/v/0-5-20-mm-nht-1053-stainless-steel-corded-cordless-nova-original-imahdp68rekfggjg.jpeg?q=70"
+            alt=""
+          />
+          <p>Trimmer<br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img3">
+          <img
+            src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/d/a/8/-original-imahh3p85u7yfjxd.jpeg?q=70"
+            alt=""
+          />
+          <p>Smart Watches<br /><b>Min 40% off</b></p>
+        </div>
+        <div class="img4">
+          <img
+            src="https://rukminim2.flixcart.com/image/612/612/xif0q/headphone/u/l/7/-original-imahgnf4zn5grbps.jpeg?q=70"
+            alt=""
+          />
+          <p>Neckbands<br /><b>Min 50% off</b></p>
+        </div>
+      </div>
+    </div>
+    <div class="trends3">
+      <h2>Intersting finds</h2>
+      <div class="img">
+        <div class="img1">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/9be859f78d39cc22.jpg?q=80"
+            alt=""
+          />
+          <p>Widest Range <br /><b>Min 80% off</b></p>
+        </div>
+        <div class="img2">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/9be859f78d39cc22.jpg?q=80"
+            alt=""
+          />
+          <p>In Focus Now<br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img3">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/9be859f78d39cc22.jpg?q=80"
+            alt=""
+          />
+          <p>Specials <br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img4">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/9be859f78d39cc22.jpg?q=80"
+            alt=""
+          />
+          <p>New Range <br /><b>Min 50% off</b></p>
+        </div>
+      </div>
+    </div>
+    <div class="spot">
+      <h2>In the Spotlight</h2>
+      <div class="img">
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/095d635c22160693.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/b45bf46c60d732c5.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/83f2a63a6b235e8e.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/a06c8cf5e4e2fa6d.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/0e8c3b1804f259ad.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/65982c996bc2db3b.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/ed64967bfc63c52b.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/a42e7479babd747d.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/a38129cb6a3c6388.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/250/image/0fb275c34f999293.png?q=80"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="ads">
+      <h2>Featured Brands</h2>
+      <div class="img">
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/702c49c304567a8d.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/2f1623e11f90273d.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/e03077083479ac17.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/8c84faadd959892a.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/3e82d231d2dd299e.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/2a3877e8e81c36d2.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/cf855f74373ea58d.png?q=80"
+          alt=""
+        />
+        <img
+          src="https://rukminim2.flixcart.com/fk-p-flap/350/170/image/cf689458b816243e.png?q=80"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="trends4">
+      <h2>Best value Deals on Fashion</h2>
+      <div class="img">
+        <div class="img1">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Men's Casual Shoes <br /><b>Min 80% off</b></p>
+        </div>
+        <div class="img2">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Laptop Bags<br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img3">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Men's slipper & Flip Flops <br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img4">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Belts<br /><b>Min 50% off</b></p>
+        </div>
+      </div>
+    </div>
+    <div class="item_con2">
+      <div class="images">
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/68/68/image/fa2a3de2c04ceae4.jpg?q=80"
+            alt=""
+          />
+          <p>For GenZ</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/68/68/image/5ec9725ee1bc6137.png?q=80"
+            alt=""
+          />
+          <p>Gift Card</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/68/68/image/be139300ea4da8c9.png?q=80"
+            alt=""
+          />
+          <p>Black</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/68/68/image/2146fd64b40ea493.jpg?q=80"
+            alt=""
+          />
+          <p>Super card</p>
+        </div>
+        <div class="img">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/68/68/image/7ee61384db3e3beb.jpg?q=80"
+            alt=""
+          />
+          <p>New Gen</p>
+        </div>
+      </div>
+    </div>
+    <div class="trends5">
+      <h2>For a colorful Holi</h2>
+      <div class="img">
+        <div class="img1">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Men's Casual Shoes <br /><b>Min 80% off</b></p>
+        </div>
+        <div class="img2">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Men's Sports Shoes<br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img3">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Men's slipper & Flip Flops <br /><b>Min 50% off</b></p>
+        </div>
+        <div class="img4">
+          <img
+            src="https://rukminim1.flixcart.com/fk-p-flap/98/98/image/e8bb656b404b6151.jpg?q=80"
+            alt=""
+          />
+          <p>Face Wash<br /><b>Min 50% off</b></p>
+        </div>
+      </div>
+    </div>
+    <div class="items">
+      <div class="product">
+        <div class="img">
+          <img
+            src="https://rukminim2.flixcart.com/image/1366/1366/xif0q/salwar-kurta-dupatta/k/d/n/4xl-dk0912-divena-original-imaguu74gc7phfzh.jpeg?q=90"
+            alt=""
+          />
+        </div>
+        <h4><b>Divena</b>Lorem ipsum dolar</h4>
+        <h5><del>₹4500</del>&nbsp; ₹2999</h5>
+      </div>
+      <div class="product">
+        <div class="img">
+          <img
+            src="https://rukminim2.flixcart.com/image/1366/1366/xif0q/salwar-kurta-dupatta/k/d/n/4xl-dk0912-divena-original-imaguu74gc7phfzh.jpeg?q=90"
+            alt=""
+          />
+        </div>
+        <h4><b>Divena</b>Lorem ipsum dolar</h4>
+        <h5><del>₹4500</del>&nbsp; ₹2999</h5>
+      </div>
+      <div class="product">
+        <div class="img">
+          <img
+            src="https://rukminim2.flixcart.com/image/1366/1366/xif0q/salwar-kurta-dupatta/k/d/n/4xl-dk0912-divena-original-imaguu74gc7phfzh.jpeg?q=90"
+            alt=""
+          />
+        </div>
+        <h4><b>Divena</b>Lorem ipsum dolar</h4>
+        <h5><del>₹4500</del>&nbsp; ₹2999</h5>
+      </div>
+      <div class="product">
+        <div class="img">
+          <img
+            src="https://rukminim2.flixcart.com/image/1366/1366/xif0q/salwar-kurta-dupatta/k/d/n/4xl-dk0912-divena-original-imaguu74gc7phfzh.jpeg?q=90"
+            alt=""
+          />
+        </div>
+        <h4><b>Divena</b>Lorem ipsum dolar</h4>
+        <h5><del>₹4500</del>&nbsp; ₹2999</h5>
+      </div>
+      <div class="product">
+        <div class="img">
+          <img
+            src="https://rukminim2.flixcart.com/image/1366/1366/xif0q/salwar-kurta-dupatta/k/d/n/4xl-dk0912-divena-original-imaguu74gc7phfzh.jpeg?q=90"
+            alt=""
+          />
+        </div>
+        <h4><b>Divena</b>Lorem ipsum dolar</h4>
+        <h5><del>₹4500</del>&nbsp; ₹2999</h5>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="footer1">
+        <div class="ftr1">
+          <ul>
+            <li class="li_1">ABOUT</li>
+            <li>Contact Us</li>
+            <li>About Us</li>
+            <li>Career</li>
+            <li>Flipkart Stories</li>
+            <li>Press</li>
+            <li>Corporate Information</li>
+          </ul>
+          <ul>
+            <li class="li_1">GROUP COMPANIES</li>
+            <li>Myntra</li>
+            <li>Cleartrip</li>
+            <li>Shopsy</li>
+          </ul>
+          <ul>
+            <li class="li_1">HELP</li>
+            <li>Payment</li>
+            <li>Shipping</li>
+            <li>Cancellation & Returns</li>
+            <li>Faq</li>
+          </ul>
+          <ul>
+            <li class="li_1">CONSUMER POLICY</li>
+            <li>Cancellation & Returns</li>
+            <li>Terms of Use</li>
+            <li>Security</li>
+            <li>Privacy</li>
+            <li>Sitemap</li>
+            <li>Grievance Redressal</li>
+            <li>EPR Compliance</li>
+            <li>Food Safety Connect App</li>
+            <li></li>
+          </ul>
+        </div>
+        <div class="ftr2">
+          <div class="cont">
+            <dl class="cont_1">
+              <dt class="dt_1">Mail Us:</dt>
+              <dd>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Molestias earum obcaecati animi non quas eveniet vel? Amet sunt,
+                laboriosam unde necessitatibus eum
+              </dd>
+            </dl>
+            <dl class="cont_2">
+              <dt class="dt_1">Social:</dt>
+              <dd>
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+              </dd>
+            </dl>
+          </div>
+          <dl>
+            <dt class="dt_1">Registered Office Address:</dt>
+            <dd>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Molestias earum obcaecati animi non quas eveniet vel? Amet sunt,
+              laboriosam unde necessitatibus eum non quas eveniet vel? Amet
+              sunt, laboriosam unde necessitatibus eum
+            </dd>
+          </dl>
+        </div>
+      </div>
+      <hr />
+      <div class="footer2">
+        <div class="fit2_1">
+          <a href="#"
+            ><i class="fa fa-gift" aria-hidden="true"></i> Become a Seller</a
+          >
+          <a href="#"
+            ><i class="fa fa-gift" aria-hidden="true"></i> Advertise</a
+          >
+          <a href="#"
+            ><i class="fa fa-gift" aria-hidden="true"></i> Gift Card</a
+          >
+          <a href="#"><i class="fa fa-question" aria-hidden="true"></i> Help</a>
+        </div>
+        <div class="fit2_2">
+          <a href="#">@ 2007-2026 Flipkart.com</a>
+        </div>
+        <div class="fit2_3">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0939/8222/8553/files/payment-method.png?v=1750402848"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
